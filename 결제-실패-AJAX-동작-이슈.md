@@ -8,7 +8,7 @@
      PaymentFailException 핸들링 코드 <br>
      ![1](https://github.com/DPODW/OurBook/assets/110981825/40f6b02a-090c-46f3-b1ba-eb2fb6041dd8)
 
-    - 발생한 문제: 결제에 실패할 시, 서버에서의 처리(환불, 구매 내역이 생겼다면 제거, `PaymentFailException` 의 정상 발생) 은<br>
+    - 발생한 문제: 결제에 실패할 시, 서버에서의 처리(환불, 구매 내역이 생겼다면 제거, `PaymentFailException` 의 정상 발생)은<br>
       정상적으로 이루어지나 최종적으로 결제 실패 화면으로 이동하지 않음.
 
 ***
